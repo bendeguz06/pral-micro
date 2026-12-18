@@ -12,3 +12,10 @@ Pinned to `leanprover/lean4:v4.35.0` with Mathlib `v4.35.0`: the newest stable L
 lake exe cache get
 lake build
 ```
+
+Python environment (LeanInteract, used by `env/`):
+
+```sh
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+```
